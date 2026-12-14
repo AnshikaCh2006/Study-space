@@ -1,0 +1,11 @@
+@import "tailwindcss";
+:root{color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+body{font-family:Nunito,system-ui,sans-serif;color:#2b2a4c;background:#fffdf7 radial-gradient(#e9e1ff 1.5px,transparent 1.5px) 0 0/26px 26px}
+h1,h2,h3{font-family:Fredoka,system-ui,sans-serif}
+.card{background:#fff;border:2px solid #2b2a4c;border-radius:22px 18px 24px 16px;padding:18px;box-shadow:4px 5px 0 #d9ccff}
+a.card{transition:transform .15s}a.card:hover{transform:rotate(-1deg) translateY(-3px)}
+.btn{display:inline-block;border:2px solid #2b2a4c;border-radius:999px;padding:5px 14px;font-size:13px;font-weight:700;background:#ffe58a;cursor:pointer}
+.btn:hover{background:#ffd1e3}
+input,select,textarea{border:2px solid #d9ccff;border-radius:12px;padding:6px 8px;background:#fff;font-size:13px;max-width:100%}
+.wavy{text-decoration:underline wavy #ff8fb8 3px;text-underline-offset:10px}
+@media (prefers-reduced-motion:reduce){a.card{transition:none}a.card:hover{transform:none}}
