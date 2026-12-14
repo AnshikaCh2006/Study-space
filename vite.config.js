@@ -1,5 +1,12 @@
-import {defineConfig} from 'vite'
+import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tw from '@tailwindcss/vite'
-import {viteSingleFile} from 'vite-plugin-singlefile'
-export default defineConfig({base:process.env.BASE_PATH||"./",plugins:[react(),tw(),viteSingleFile()],build:{target:"esnext"}})
+import { viteSingleFile } from 'vite-plugin-singlefile'
+
+export default defineConfig({
+  base: '/Study-space/',
+  plugins: [react(), tw(), viteSingleFile()],
+  build: {
+    target: 'esnext'
+  }
+})
