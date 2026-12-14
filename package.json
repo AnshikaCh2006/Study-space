@@ -1,0 +1,1 @@
+{"name":"sparkbook","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build"},"dependencies":{"pdfjs-dist":"^4.7.76","react":"18.3.1","react-dom":"18.3.1","react-router-dom":"6.26.2"},"devDependencies":{"@tailwindcss/vite":"4.1.13","@vitejs/plugin-react":"4.3.1","tailwindcss":"4.1.13","vite":"5.4.8","vite-plugin-singlefile":"2.0.2"}}
